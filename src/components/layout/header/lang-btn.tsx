@@ -37,10 +37,10 @@ export function LangBtn() {
         "
       >
         {/* Screws on bezel */}
-        <span className="absolute top-0.5 left-1/2 -translate-x-1/2 w-0.75 h-0.75 bg-black/40 dark:bg-white/30 rounded-full" />
-        <span className="absolute bottom-0.5 left-1/2 -translate-x-1/2 w-0.75 h-0.75 bg-black/40 dark:bg-white/30 rounded-full" />
-        <span className="absolute top-1/2 left-0.5 -translate-y-1/2 w-0.75 h-0.75 bg-black/40 dark:bg-white/30 rounded-full" />
-        <span className="absolute top-1/2 right-0.5 -translate-y-1/2 w-0.75 h-0.75 bg-black/40 dark:bg-white/30 rounded-full" />
+        <span className="absolute top-0.5 left-1/2 -translate-x-1/2 w-0.75 h-0.75 bg-btn-screw rounded-full" />
+        <span className="absolute bottom-0.5 left-1/2 -translate-x-1/2 w-0.75 h-0.75 bg-btn-screw rounded-full" />
+        <span className="absolute top-1/2 left-0.5 -translate-y-1/2 w-0.75 h-0.75 bg-btn-screw rounded-full" />
+        <span className="absolute top-1/2 right-0.5 -translate-y-1/2 w-0.75 h-0.75 bg-btn-screw rounded-full" />
 
         {/* Inner socket well */}
         <div className="w-full h-full rounded-full bg-[#0a0c0f] p-[2.5px] shadow-[inset_0_3px_6px_rgba(0,0,0,0.95)] flex items-center justify-center overflow-hidden">
