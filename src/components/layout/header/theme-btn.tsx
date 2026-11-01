@@ -12,6 +12,7 @@ export function ThemeBtn() {
   const { isSoundActive, playSfx } = useAudioStore();
   const { i18n } = useTranslation();
   const isEs = i18n.language === "es";
+  const Icon = isDarkTheme ? HiOutlineSparkles : HiOutlineExclamationTriangle;
 
   const handleToggleTheme = () => {
     if (isSoundActive) {
@@ -116,11 +117,7 @@ export function ThemeBtn() {
             )}
 
             {/* Master Icon with Phosphor / Tactical Illumination */}
-            {isDarkTheme ? (
-              <HiOutlineSparkles className="relative z-10 text-[20px] sm:text-[22px] text-[#e0f7ff] drop-shadow-[0_0_8px_#00e5ff]" />
-            ) : (
-              <HiOutlineExclamationTriangle className="relative z-10 text-[20px] sm:text-[22px] text-white drop-shadow-[0_0_6px_rgba(255,255,255,0.7)]" />
-            )}
+            <Icon className="relative z-10 text-[20px] sm:text-[22px] text-white/90 dark:text-[#e0f7ff] drop-shadow-[0_0_6px_rgba(255,255,255,0.7)] dark:drop-shadow-[0_0_8px_#00e5ff]" />
           </motion.button>
         </div>
       </div>
