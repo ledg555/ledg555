@@ -35,7 +35,7 @@ export function TransmissionBtn() {
       {/* Outer Sci-Fi Bezel Socket (Matte Ceramic/Metal Housing) */}
       <div
         className={`
-          relative w-12 h-12 rounded-full flex items-center justify-center p-1.5
+          relative w-12 h-12 rounded-full flex justify-center items-center p-1.5
           transition-colors duration-100
           ${
             isDarkTheme
