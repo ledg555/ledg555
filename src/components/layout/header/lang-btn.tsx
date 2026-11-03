@@ -61,12 +61,7 @@ export function LangBtn() {
             <div className="absolute inset-0.75 rounded-full border border-black/25 dark:border-white/10 pointer-events-none" />
 
             {/* Inner Emblem Badge: Sci-Fi Tactical Flag Badge with subtle matrix overlay */}
-            <div className="relative z-10 flex justify-center items-center w-5 h-5 sm:w-6 sm:h-6 rounded-full overflow-hidden dark:shadow-[0_0_4px_rgba(245,158,11,0.25)]">
-              <Icon className="w-3/4 h-3/4 overflow-visible text-hull-safe" />
-              {/* Sci-Fi Tactical Matte Filter Overlay */}
-              {/* <div className="absolute inset-0 bg-hull-safe/10 mix-blend-color pointer-events-none" /> */}
-              {/* <div className="absolute inset-0 shadow-[inset_0_0_1px_rgba(0,0,0,0.5)] pointer-events-none" /> */}
-            </div>
+            <Icon className="relative top-[0.5px] z-10 w-[18px] transition-all duration-300 overflow-visible text-hull-safe drop-shadow-[0_0_6px_var(--hull-safe)]" />
           </motion.button>
         </div>
       </div>

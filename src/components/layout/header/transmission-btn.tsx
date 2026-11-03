@@ -2,11 +2,9 @@ import { motion } from "motion/react";
 import { HiOutlineSignal } from "react-icons/hi2";
 import { useTranslation } from "react-i18next";
 import { useAudioStore } from "../../../store/audio";
-import { useThemeStore } from "../../../store/theme";
 
 export function TransmissionBtn() {
   const { isSoundActive, toggleSound, playSfx } = useAudioStore();
-  const { isDarkTheme } = useThemeStore();
   const { i18n } = useTranslation();
   const isEs = i18n.language === "es";
 
@@ -76,16 +74,6 @@ export function TransmissionBtn() {
           >
             {/* Concentric Milled Tactile Groove */}
             <div className="absolute inset-0.75 rounded-full border border-black/25 dark:border-white/10 pointer-events-none" />
-
-            {/* Active Status Backlight Glow */}
-            {/* {isSoundActive && (
-              <div
-                className={`pointer-events-none absolute inset-0 rounded-full animate-pulse opacity-60 ${isDarkTheme
-                  ? "bg-[#ff9c10]/80 shadow-[0_0_10px_#ff9c10]"
-                  : "bg-[#00e676]/25 shadow-[0_0_10px_#00e676]"
-                  }`}
-              />
-            )} */}
 
             {/* Signal Icon */}
             <HiOutlineSignal data-active={isSoundActive}
