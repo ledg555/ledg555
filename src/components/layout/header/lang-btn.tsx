@@ -48,8 +48,8 @@ export function LangBtn() {
             type="button"
             aria-label={titleText}
             className="
-              relative w-full h-full rounded-full flex items-center justify-center cursor-pointer outline-none overflow-hidden
-              transition-colors duration-200 bg-btn-cap border-b border-b-btn-cap-border-b shadow-[0_3px_0_#6b7685,0_4px_5px_rgba(0,0,0,0.35),inset_0_1px_1px_rgba(255,255,255,0.9),inset_0_-2px_2px_rgba(0,0,0,0.35)] dark:shadow-[0_3px_0_#0a0c0e,0_4px_6px_rgba(0,0,0,0.6),inset_0_1px_2px_rgba(255,255,255,0.15),inset_0_-2px_2px_rgba(0,0,0,0.5)] active:shadow-[0_0px_0_#6f7b8b,inset_0_2px_4px_rgba(0,0,0,0.6)] "
+              relative w-full h-full rounded-full flex justify-center items-center cursor-pointer outline-none overflow-hidden
+              transition-colors duration-300 bg-btn-cap border-b border-b-btn-cap-border-b shadow-[0_3px_0_#6b7685,0_4px_5px_rgba(0,0,0,0.35),inset_0_1px_1px_rgba(255,255,255,0.9),inset_0_-2px_2px_rgba(0,0,0,0.35)] dark:shadow-[0_3px_0_#0a0c0e,0_4px_6px_rgba(0,0,0,0.6),inset_0_1px_2px_rgba(255,255,255,0.15),inset_0_-2px_2px_rgba(0,0,0,0.5)] active:shadow-[0_0px_0_#6f7b8b,inset_0_2px_4px_rgba(0,0,0,0.6)]"
             whileHover={{ scale: 1.03 }}
             whileTap={{
               y: 3,
@@ -61,11 +61,11 @@ export function LangBtn() {
             <div className="absolute inset-0.75 rounded-full border border-black/25 dark:border-white/10 pointer-events-none" />
 
             {/* Inner Emblem Badge: Sci-Fi Tactical Flag Badge with subtle matrix overlay */}
-            <div className="relative z-10 flex items-center justify-center w-5 h-5 sm:w-6 sm:h-6 rounded-full overflow-hidden dark:shadow-[0_0_4px_rgba(245,158,11,0.25)]">
-              <Icon className="w-3/4 h-3/4 overflow-visible text-hull-safe"></Icon>
+            <div className="relative z-10 flex justify-center items-center w-5 h-5 sm:w-6 sm:h-6 rounded-full overflow-hidden dark:shadow-[0_0_4px_rgba(245,158,11,0.25)]">
+              <Icon className="w-3/4 h-3/4 overflow-visible text-hull-safe" />
               {/* Sci-Fi Tactical Matte Filter Overlay */}
-              <div className="absolute inset-0 bg-hull-safe/10 mix-blend-color pointer-events-none" />
-              <div className="absolute inset-0 shadow-[inset_0_0_1px_rgba(0,0,0,0.5)] pointer-events-none" />
+              {/* <div className="absolute inset-0 bg-hull-safe/10 mix-blend-color pointer-events-none" /> */}
+              {/* <div className="absolute inset-0 shadow-[inset_0_0_1px_rgba(0,0,0,0.5)] pointer-events-none" /> */}
             </div>
           </motion.button>
         </div>
