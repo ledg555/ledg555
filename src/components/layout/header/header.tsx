@@ -1,7 +1,7 @@
 import { motion } from "motion/react";
 import { Link, useLocation } from "react-router";
 import { ThemeBtn } from "./theme-btn";
-import { navLinks } from "../../../constants/common";
+import { common } from "../../../constants/common";
 import { useTranslation } from "react-i18next";
 import { LangBtn } from "./lang-btn";
 import { SpeedDialContact } from "./speed-dial-contact";
@@ -32,13 +32,13 @@ export function Header() {
 
       {/* Navigation */}
       <nav className="hidden lm:flex lm:justify-evenly grow items-center gap-4">
-        {navLinks.map((item) => {
+        {common.header.navlinks.map((item) => {
           const isCurrentPath = location.pathname === item.url;
           return (
             <Link
               key={item.key}
               to={item.url}
-              title={t(`navigationData.${item.key}`, {
+              title={t(`navlinks.${item.key}`, {
                 ns: "common",
               })}
               data-active={isCurrentPath}
@@ -60,11 +60,10 @@ export function Header() {
 
                 {/* Layer 2: HUD Inset Wireframe & Reticle Frame */}
                 <div
-                  className={`pointer-events-none absolute inset-0.5 rounded-[12px/8px] border transition-all duration-300 ${
-                    isCurrentPath
-                      ? "border-(--screen-border-active) shadow-[inset_0_0_8px_var(--screen-glow-active)]"
-                      : "border-(--screen-border) opacity-60 group-hover:opacity-100 group-hover:border-(--screen-border-active)"
-                  }`}
+                  className={`pointer-events-none absolute inset-0.5 rounded-[12px/8px] border transition-all duration-300 ${isCurrentPath
+                    ? "border-(--screen-border-active) shadow-[inset_0_0_8px_var(--screen-glow-active)]"
+                    : "border-(--screen-border) opacity-60 group-hover:opacity-100 group-hover:border-(--screen-border-active)"
+                    }`}
                 />
 
                 {/* Layer 3: Glass Specular Glare (Top-down crystal sheen) */}
@@ -97,11 +96,10 @@ export function Header() {
 
                 {/* Icon with Phosphor Glow */}
                 <item.icon
-                  className={`text-[22px] z-10 transition-all duration-300 shrink-0 ${
-                    isCurrentPath
-                      ? "text-white"
-                      : "text-(--screen-text) group-hover:text-white group-hover:scale-105"
-                  }`}
+                  className={`text-[22px] z-10 transition-all duration-300 shrink-0 ${isCurrentPath
+                    ? "text-white"
+                    : "text-(--screen-text) group-hover:text-white group-hover:scale-105"
+                    }`}
                   style={{
                     filter: isCurrentPath
                       ? "drop-shadow(0 0 6px var(--screen-text-glow)) drop-shadow(0 0 12px var(--screen-glow-active))"
@@ -111,18 +109,17 @@ export function Header() {
 
                 {/* Label with Phosphor Text Glow */}
                 <span
-                  className={`font-semibold text-xs sm:text-sm tracking-wide hidden 2xl:block z-10 select-none transition-all duration-100 ${
-                    isCurrentPath
-                      ? "text-white font-bold"
-                      : "text-(--screen-text) group-hover:text-white"
-                  }`}
+                  className={`font-semibold text-xs sm:text-sm tracking-wide hidden 2xl:block z-10 select-none transition-all duration-100 ${isCurrentPath
+                    ? "text-white font-bold"
+                    : "text-(--screen-text) group-hover:text-white"
+                    }`}
                   style={{
                     textShadow: isCurrentPath
                       ? "0 0 8px var(--screen-text-glow), 0 0 14px var(--screen-glow-active)"
                       : "0 0 5px var(--screen-text-glow)",
                   }}
                 >
-                  {t(`navigationData.${item.key}`, { ns: "common" })}
+                  {t(`navlinks.${item.key}`, { ns: "common" })}
                 </span>
               </div>
             </Link>
