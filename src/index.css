@@ -298,7 +298,7 @@
   );
   --btn-cap-border-b: var(--primitive-titanium-500);
   --btn-cap-shadow: var(--primitive-titanium-400);
-  --btn-screw: rgb(from var(--primitive-ceramic-950) r g b / 40%);
+  --btn-screw: rgb(from var(--primitive-titanium-850) r g b / 50%);
 }
 
 .dark {
@@ -377,7 +377,7 @@
   );
   --btn-cap-border-b: rgb(from var(--primitive-ceramic-950) r g b / 80%);
   --btn-cap-shadow: var(--primitive-titanium-950);
-  --btn-screw: rgb(from white r g b / 20%);
+  --btn-screw: rgb(from var(--primitive-titanium-50) r g b / 30%);
 }
 
 @theme {

@@ -73,31 +73,3 @@ export const common = {
     ],
   },
 };
-
-export const navLinks = [
-  {
-    key: "home",
-    url: "/",
-    icon: MdOutlineAnchor,
-  },
-  {
-    key: "projects",
-    url: "/projects",
-    icon: LuTerminal,
-  },
-  {
-    key: "experience",
-    url: "/experience",
-    icon: LuOrbit,
-  },
-  {
-    key: "skills",
-    url: "/skills",
-    icon: HiOutlineBolt,
-  },
-  {
-    key: "contact",
-    url: "/contact",
-    icon: HiOutlineUsers,
-  },
-];
