@@ -1,6 +1,6 @@
 {
   "shipName": "AEGIS BB-0057 BOLD DRAGON",
-  "navigationData": {
+  "navlinks": {
     "home": "Command Bridge",
     "projects": "Systems Bay",
     "experience": "Magellanic Hall",

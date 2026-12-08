@@ -53,7 +53,7 @@ Strictly obey the 3-layer architecture defined in index.css:
 
 ## 4. Starship Topology & Sections (Layer 2)
 
-All sections are 2.5D interactive environments with Layer 0 (Nebula image), Layer 1 (3D R3F Starfield), Layer 2 (Section bg image), and Layer 3 (Fixed Ship HUD Ceiling and interactive elements).
+All sections are 2.5D (except for the Magellanic Hall, which will be full 3D) interactive environments with Layer 0 (Nebula image), Layer 1 (3D R3F Starfield), Layer 2 (Section bg image and its interactive elements), and Layer 3 (Fixed Ship HUD Ceiling).
 
 ### 1. Command Bridge (Home - /{en,es})
 
@@ -89,12 +89,12 @@ All sections are 2.5D interactive environments with Layer 0 (Nebula image), Laye
 
 ## 5. Screen Transitions & Navigation Protocol
 
-- Do not use instant cuts between ship chambers.
-- Route changes could use motion's AnimatePresence with directional shifts matching the ship's physical layout:
-  - Lateral movements (Bridge <-> Systems Bay, Bridge <-> Agora) could slide horizontally (translateX).
+- Don't use instant cuts between ship chambers.
+- Route changes must use motion's AnimatePresence with directional shifts matching the ship's physical layout:
+  - Lateral movements (Bridge <-> Systems Bay, Bridge <-> Agora) must slide horizontally (translateX).
   - Vertical drops (Bridge <-> Armory) could slide vertically (translateY).
   - Deep scans (Bridge <-> Magellanic Hall) could use optical zoom-in (scale + anamorphic glare wipe).
-- Transitions should only animate transform, opacity, and filter: blur to maintain 60 FPS on low end devices.
+- Transitions should only animate transform and opacity to maintain 60 FPS on low end devices.
 
 ## 6. Internationalization (i18n) Rules
 
