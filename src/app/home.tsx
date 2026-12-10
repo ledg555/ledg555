@@ -75,7 +75,7 @@ export function HomePage() {
           {/* Photo */}
           <div className="shrink-0">
             <img
-              src="/Luis Delgado.webp"
+              src="/Luis Delgado.avif"
               alt={ABOUT.name}
               className="w-28 h-28 rounded-full object-cover ring-2 ring-accent-base shadow-lg shadow-accent-glow"
             />

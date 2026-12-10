@@ -35,7 +35,7 @@ export function SpeedDialContact() {
           {/* Cara Frontal (Tu foto) */}
           <div className="absolute inset-0 backface-hidden">
             <img
-              src="/Luis Delgado.webp"
+              src="/Luis Delgado.avif"
               alt="Comms"
               className="w-full h-full object-cover rounded-full"
             />
