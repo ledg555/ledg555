@@ -31,7 +31,7 @@ src/
 │ ├── feedback/ # Glassmorphic sci-fi modals & snacks
 │ └── ui/ # Reusable primitives (Buttons, ScreenWrappers)
 ├── constants/ # Static immutable data (IDs, URLs, tech tags, metrics)
-├── features/ # Section subfolders with own components, hooks, types, etc. folders.
+├── features/ # Section subfolders with their own components, hooks, types, etc. folders.
 ├── hooks/ # Custom hooks (audio, ship state, viewport queries)
 └── store/ # Zustand global stores (useShipStore, useAudioStore)
 ```
