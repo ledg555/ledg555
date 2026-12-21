@@ -7,6 +7,7 @@ import { ProjectsPage } from "./app/projects";
 import { ExperiencePage } from "./app/experience";
 import { SkillsPage } from "./app/skills";
 import { ContactPage } from "./app/contact";
+import { TestPage } from "./app/test";
 // import LanguageRedirect from "../components/LangRedirect";
 
 const routes = [
@@ -20,6 +21,7 @@ const routes = [
       { path: "experience", Component: ExperiencePage },
       { path: "skills", Component: SkillsPage },
       { path: "contact", Component: ContactPage },
+      { path: "test", Component: TestPage },
     ],
   },
   // TODO: Sync url path lang segment with selected locale
