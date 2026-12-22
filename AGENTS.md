@@ -58,10 +58,10 @@ All sections are 2.5D (except for the Magellanic Hall, which will be full 3D) in
 ### 1. Command Bridge (Home - /{en,es})
 
 - Navigational Access Points:
-  - Left Gate -> /systems-bay
-  - Right Gate -> /agora
-  - Floor Service Hatch -> /armory
-  - Stellar Console -> /magellanic-hall
+  - Left Gate -> /projects
+  - Right Gate -> /contact
+  - Floor Service Hatch -> /skills
+  - Stellar Console -> /experience
 - Interactive Props:
   - Captain's Seat Console: Opens OfficerCard glassmorphic modal with profile summary.
   - Tactical Minimap: Dynamic overlay rendering current ship section coordinates on some aspect ratios.
