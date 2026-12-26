@@ -34,7 +34,7 @@ export function RootLayout() {
           <Header />
         </div>
 
-        <main className="flex-1 w-full p-8 pt-22 pointer-events-auto overflow-y-auto">
+        <main className="relative flex-1 w-full h-full pointer-events-auto overflow-hidden">
           <Outlet />
         </main>
       </div>

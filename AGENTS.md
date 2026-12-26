@@ -53,7 +53,7 @@ Strictly obey the 3-layer architecture defined in index.css:
 
 ## 4. Starship Topology & Sections (Layer 2)
 
-All sections are 2.5D (except for the Magellanic Hall, which will be full 3D) interactive environments with Layer 0 (Nebula image), Layer 1 (3D R3F Starfield), Layer 2 (Section bg image and its interactive elements), and Layer 3 (Fixed Ship HUD Ceiling).
+All sections are 2.5D (except for the Magellanic Hall, which will be full 3D) interactive environments with Layer 0 (Nebula image), Layer 1 (3D R3F Starfield), Layer 2 (Section bg image and its interactive elements), and Layer 3 (Tactical Visor HUD).
 
 ### 1. Command Bridge (Home - /{en,es})
 
